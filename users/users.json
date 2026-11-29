@@ -184,8 +184,8 @@
       "projektCampingId": "",
       "kontrollAnlaggningId": "",
       "kontrollAnlaggningNamn": "",
-      "kontrollAnsvarigAnlaggningId": "",
-      "kontrollAnsvarigAnlaggningNamn": "",
+      "kontrollAnsvarigAnlaggningId": "graddos",
+      "kontrollAnsvarigAnlaggningNamn": "Gräddös Pärla",
       "kontrollAdminAnlaggningId": "",
       "kontrollAdminAnlaggningNamn": ""
     },
