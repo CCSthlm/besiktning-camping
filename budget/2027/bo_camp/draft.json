@@ -34,8 +34,8 @@
     {
       "kb": "60",
       "omrade": "Lekplats",
-      "atgard": "Utbyte lekplatsens flygplansgunga",
-      "kommentar": "",
+      "atgard": "Utbyte fjädergunga lekplatsen",
+      "kommentar": "Nuvarande fjädergunga i form av ett flygplan är trasig.",
       "y2026": 0,
       "y2027": 10000,
       "y2028": 0,
@@ -44,5 +44,5 @@
       "y2031": 0
     }
   ],
-  "autosparad": "2026-11-29T11:28:52.535Z"
+  "autosparad": "2026-11-29T13:38:29.514Z"
 }
