@@ -19,7 +19,9 @@
     "4309": 30000,
     "8830": -220000
   },
-  "kommentarer": {},
+  "kommentarer": {
+    "4309": "trubadurer"
+  },
   "paramVarden": {
     "arvoden_antal": 1,
     "arvoden_belopp": 20000,
@@ -39,5 +41,5 @@
       "y2031": 0
     }
   ],
-  "autosparad": "2026-11-29T11:49:26.376Z"
+  "autosparad": "2026-11-29T11:49:33.653Z"
 }
