@@ -1,6 +1,7 @@
 {
   "kontoVarden": {
     "3300": 17000,
+    "4011": 0,
     "8830": -220000
   },
   "kommentarer": {},
@@ -10,5 +11,5 @@
     "soc_avg_lonekostnad": 20000
   },
   "investeringar": [],
-  "autosparad": "2026-11-24T19:42:40.636Z"
+  "autosparad": "2026-11-29T11:29:51.186Z"
 }
