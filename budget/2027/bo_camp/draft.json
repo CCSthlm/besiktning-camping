@@ -10,7 +10,8 @@
   "kommentarer": {},
   "paramVarden": {
     "helarsplatser_antal": 52,
-    "helarsplatser_pris": 18750
+    "helarsplatser_pris": 18750,
+    "gastavgift_antal": 88
   },
   "investeringar": [
     {
@@ -38,5 +39,5 @@
       "y2031": 0
     }
   ],
-  "autosparad": "2026-11-29T11:04:24.771Z"
+  "autosparad": "2026-11-29T11:09:09.557Z"
 }
