@@ -14,7 +14,7 @@
     "helarsplatser_pris": 18750,
     "gastavgift_antal": 1751,
     "gastavgift_pris": 425,
-    "loner_sommarvard": 16
+    "loner_sommarvard": 8
   },
   "investeringar": [
     {
@@ -42,5 +42,5 @@
       "y2031": 0
     }
   ],
-  "autosparad": "2026-11-29T11:13:06.667Z"
+  "autosparad": "2026-11-29T11:13:18.727Z"
 }
