@@ -234,7 +234,19 @@
       "y2029": 0,
       "y2030": 0,
       "y2031": 0
+    },
+    {
+      "kb": "60",
+      "omrade": "Elstolpar",
+      "atgard": "Utbyte av elstolpar till nya med automatisk avläsning.",
+      "kommentar": "",
+      "y2026": 0,
+      "y2027": 0,
+      "y2028": 0,
+      "y2029": 0,
+      "y2030": 0,
+      "y2031": 0
     }
   ],
-  "autosparad": "2026-11-29T14:05:47.307Z"
+  "autosparad": "2026-11-29T14:07:21.642Z"
 }
