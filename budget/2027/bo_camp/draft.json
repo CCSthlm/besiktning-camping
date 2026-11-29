@@ -4,7 +4,7 @@
     "3012": 26200,
     "3016": 280000,
     "3029": 0,
-    "4011": 239000,
+    "4011": 357719,
     "4305": 0,
     "7610": 40000,
     "8830": -220000
@@ -246,7 +246,19 @@
       "y2029": 0,
       "y2030": 0,
       "y2031": 0
+    },
+    {
+      "kb": "60",
+      "omrade": "Utslagsback och pissoar",
+      "atgard": "Kvarstående arbete enligt offert",
+      "kommentar": "Enligt offert från Hammarbackens bygg och fastighetstjänst AB",
+      "y2026": 0,
+      "y2027": 118719,
+      "y2028": 0,
+      "y2029": 0,
+      "y2030": 0,
+      "y2031": 0
     }
   ],
-  "autosparad": "2026-11-29T14:07:21.642Z"
+  "autosparad": "2026-11-29T14:17:28.121Z"
 }
