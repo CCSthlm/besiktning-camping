@@ -270,7 +270,19 @@
       "y2029": 0,
       "y2030": 0,
       "y2031": 0
+    },
+    {
+      "kb": "60",
+      "omrade": "Varmvattenberedare",
+      "atgard": "Utbyte av varmvattenberedare",
+      "kommentar": "Summa ? År 2028 som tidigast",
+      "y2026": 0,
+      "y2027": 0,
+      "y2028": 0,
+      "y2029": 0,
+      "y2030": 0,
+      "y2031": 0
     }
   ],
-  "autosparad": "2026-11-29T14:24:27.922Z"
+  "autosparad": "2026-11-29T14:26:23.066Z"
 }
