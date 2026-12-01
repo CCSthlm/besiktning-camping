@@ -115,7 +115,7 @@
       "ansvarig": "Malin Liljedahl",
       "deadline": "2026-10-03",
       "kommentar": "Sektionen ser två delar. Får inte ha så mycket folk på innomhus fest. Det måste finnas vakter på plats samt detta är inte den typ av restaurang som vi skall ha inom sektionen. Folk såg detta  som en nattklubb.\n\nTillsägelse och sitta ner med restaurangansvarig. Aldrig mer att detta händer.",
-      "status": "pågående",
+      "status": "stängd",
       "eskalerad": false,
       "bilder": [],
       "dynamicFields": {
@@ -136,6 +136,13 @@
           "händelse": "Status: Ny → Pågående",
           "kommentar": "Sektionen ser två delar. Får inte ha så mycket folk på innomhus fest. Det måste finnas vakter på plats samt detta är inte den typ av restaurang som vi skall ha inom sektionen. Folk såg detta  som en nattklubb.\n\nTillsägelse och sitta ner med restaurangansvarig. Aldrig mer att detta händer.",
           "status": "pågående"
+        },
+        {
+          "ts": "2026-12-01T19:23:16.686Z",
+          "av": "Massimo Johansson",
+          "händelse": "Status: Pågående → Stängd",
+          "kommentar": "",
+          "status": "stängd"
         }
       ]
     },
