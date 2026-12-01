@@ -74,8 +74,8 @@
       "omedelbar": "Campingvärd har städat och åtgärdat i stugan",
       "ansvarig": "Anna och Linda",
       "deadline": "2026-10-02",
-      "kommentar": "Åtgärdat och klart",
-      "status": "ny",
+      "kommentar": "Åtgärdat och klart\nDetta är inte en störningsrapport utan en avvikelse. Avvikelsen är åtgärdad. Störningsrapport är endast till för säsongsgäster.",
+      "status": "stängd",
       "eskalerad": false,
       "bilder": [],
       "dynamicFields": {
@@ -87,6 +87,13 @@
           "av": "Reception Östnora",
           "händelse": "Skapades",
           "status": "ny"
+        },
+        {
+          "ts": "2026-12-01T19:22:48.027Z",
+          "av": "Massimo Johansson",
+          "händelse": "Status: Ny → Stängd",
+          "kommentar": "Detta är inte en störningsrapport utan en avvikelse. Avvikelsen är åtgärdad. Störningsrapport är endast till för säsongsgäster.",
+          "status": "stängd"
         }
       ]
     },
