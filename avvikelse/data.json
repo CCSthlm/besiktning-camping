@@ -18,7 +18,7 @@
       "ansvarig": "",
       "deadline": "2026-12-01",
       "kommentar": "Styrelsen utdelar en skriftlig varning med tanke på arbetsmiljö och kränkande särbehandling. Detta beteende strider mot CC stadgar och uppförandekod samt mot arbetsmiljölagen.",
-      "status": "eskalerad",
+      "status": "stängd",
       "eskalerad": true,
       "bilder": [],
       "dynamicFields": {
@@ -47,6 +47,13 @@
           "händelse": "Uppdaterades",
           "kommentar": "Styrelsen utdelar en skriftlig varning med tanke på arbetsmiljö och kränkande särbehandling. Detta beteende strider mot CC stadgar och uppförandekod samt mot arbetsmiljölagen.",
           "status": "eskalerad"
+        },
+        {
+          "ts": "2026-12-01T19:20:52.732Z",
+          "av": "Massimo Johansson",
+          "händelse": "Status: Eskalerad → Stängd",
+          "kommentar": "",
+          "status": "stängd"
         }
       ]
     },
