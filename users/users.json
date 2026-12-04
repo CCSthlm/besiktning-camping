@@ -1944,7 +1944,7 @@
           "pnr": "19631009-6646",
           "date": "2026-12-04",
           "timeIn": "15:46",
-          "timeOut": "",
+          "timeOut": "21:53",
           "registeredBy": "Restaurang Östnora",
           "registeredAt": "2026-12-04T14:46:18.349Z",
           "manual": false,
@@ -3355,6 +3355,15 @@
           "user": "Restaurang Östnora",
           "action": "out",
           "detail": "Jan Törnander stämplade ut 21:53",
+          "oldVal": "",
+          "newVal": "21:53"
+        },
+        {
+          "id": "mx9gnj416pezo",
+          "ts": "2026-12-04T20:53:14.497Z",
+          "user": "Restaurang Östnora",
+          "action": "out",
+          "detail": "Sussi Törnander stämplade ut 21:53",
           "oldVal": "",
           "newVal": "21:53"
         }
