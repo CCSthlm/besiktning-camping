@@ -1972,9 +1972,23 @@
           "pnr": "19760404-0563",
           "date": "2026-12-05",
           "timeIn": "09:20",
-          "timeOut": "",
+          "timeOut": "12:35",
           "registeredBy": "Restaurang Östnora",
           "registeredAt": "2026-12-05T08:20:39.889Z",
+          "manual": false,
+          "manualReason": "",
+          "edited": false,
+          "campingId": "c8"
+        },
+        {
+          "id": "mxahkh8j1mwtr",
+          "name": "Sussi Törnander",
+          "pnr": "19631009-6646",
+          "date": "2026-12-05",
+          "timeIn": "15:06",
+          "timeOut": "",
+          "registeredBy": "Restaurang Östnora",
+          "registeredAt": "2026-12-05T14:06:37.891Z",
           "manual": false,
           "manualReason": "",
           "edited": false,
@@ -3389,6 +3403,24 @@
           "detail": "Marie Tirmén Olén stämplade in 09:20",
           "oldVal": "",
           "newVal": "09:20"
+        },
+        {
+          "id": "mxac6deojh8ar",
+          "ts": "2026-12-05T11:35:41.664Z",
+          "user": "Restaurang Östnora",
+          "action": "out",
+          "detail": "Marie Tirmén Olén stämplade ut 12:35",
+          "oldVal": "",
+          "newVal": "12:35"
+        },
+        {
+          "id": "mxahkh8jpmqws",
+          "ts": "2026-12-05T14:06:37.891Z",
+          "user": "Restaurang Östnora",
+          "action": "in",
+          "detail": "Sussi Törnander stämplade in 15:06",
+          "oldVal": "",
+          "newVal": "15:06"
         }
       ]
     }
