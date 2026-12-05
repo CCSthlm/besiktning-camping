@@ -1965,6 +1965,20 @@
           "manualReason": "",
           "edited": false,
           "campingId": "c8"
+        },
+        {
+          "id": "mxa57k9d0bc0e",
+          "name": "Marie Tirmén Olén",
+          "pnr": "19760404-0563",
+          "date": "2026-12-05",
+          "timeIn": "09:20",
+          "timeOut": "",
+          "registeredBy": "Restaurang Östnora",
+          "registeredAt": "2026-12-05T08:20:39.889Z",
+          "manual": false,
+          "manualReason": "",
+          "edited": false,
+          "campingId": "c8"
         }
       ],
       "personal": [
@@ -3366,6 +3380,15 @@
           "detail": "Sussi Törnander stämplade ut 21:53",
           "oldVal": "",
           "newVal": "21:53"
+        },
+        {
+          "id": "mxa57k9ew4q93",
+          "ts": "2026-12-05T08:20:39.890Z",
+          "user": "Restaurang Östnora",
+          "action": "in",
+          "detail": "Marie Tirmén Olén stämplade in 09:20",
+          "oldVal": "",
+          "newVal": "09:20"
         }
       ]
     }
