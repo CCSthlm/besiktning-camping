@@ -1993,6 +1993,20 @@
           "manualReason": "",
           "edited": false,
           "campingId": "c8"
+        },
+        {
+          "id": "mxahkov1u2mgr",
+          "name": "Jan Törnander",
+          "pnr": "19590103-6615",
+          "date": "2026-12-05",
+          "timeIn": "15:06",
+          "timeOut": "",
+          "registeredBy": "Restaurang Östnora",
+          "registeredAt": "2026-12-05T14:06:47.773Z",
+          "manual": false,
+          "manualReason": "",
+          "edited": false,
+          "campingId": "c8"
         }
       ],
       "personal": [
@@ -3419,6 +3433,15 @@
           "user": "Restaurang Östnora",
           "action": "in",
           "detail": "Sussi Törnander stämplade in 15:06",
+          "oldVal": "",
+          "newVal": "15:06"
+        },
+        {
+          "id": "mxahkov14vyks",
+          "ts": "2026-12-05T14:06:47.773Z",
+          "user": "Restaurang Östnora",
+          "action": "in",
+          "detail": "Jan Törnander stämplade in 15:06",
           "oldVal": "",
           "newVal": "15:06"
         }
