@@ -2000,7 +2000,7 @@
           "pnr": "19590103-6615",
           "date": "2026-12-05",
           "timeIn": "15:06",
-          "timeOut": "",
+          "timeOut": "21:45",
           "registeredBy": "Restaurang Östnora",
           "registeredAt": "2026-12-05T14:06:47.773Z",
           "manual": false,
@@ -3444,6 +3444,15 @@
           "detail": "Jan Törnander stämplade in 15:06",
           "oldVal": "",
           "newVal": "15:06"
+        },
+        {
+          "id": "mxavtsy8ouuuh",
+          "ts": "2026-12-05T20:45:47.601Z",
+          "user": "Restaurang Östnora",
+          "action": "out",
+          "detail": "Jan Törnander stämplade ut 21:45",
+          "oldVal": "",
+          "newVal": "21:45"
         }
       ]
     }
