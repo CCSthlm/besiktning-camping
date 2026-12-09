@@ -375,7 +375,17 @@
       "camping": "CC Kapellskärs Camping",
       "period": "oktober-november",
       "syfte": "Projekt 203",
-      "resor": [],
+      "resor": [
+        {
+          "datum": "2026-10-26",
+          "fordonstyp": "bil",
+          "stracka": "Norrtälje-Kapellskär-Norrtälje",
+          "km": 50,
+          "ersattning": 125,
+          "syfte": "",
+          "ts": "2026-12-09T09:23:44.933Z"
+        }
+      ],
       "status": "utkast",
       "skapad": "2026-12-09T09:22:27.905Z",
       "skapadAv": "Elisabeth Terol"
