@@ -411,6 +411,15 @@
           "ersattning": 125,
           "syfte": "",
           "ts": "2026-12-09T09:24:47.921Z"
+        },
+        {
+          "datum": "2026-11-02",
+          "fordonstyp": "bil",
+          "stracka": "Norrtälje-Kapellskär-Norrtälje",
+          "km": 50,
+          "ersattning": 125,
+          "syfte": "",
+          "ts": "2026-12-09T09:25:04.593Z"
         }
       ],
       "status": "utkast",
