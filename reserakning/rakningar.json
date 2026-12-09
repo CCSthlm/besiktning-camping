@@ -366,6 +366,19 @@
       "statusKommentar": "20261125",
       "statusTs": "2026-11-09T09:53:03.714Z",
       "statusAv": "Anna Söderman"
+    },
+    {
+      "id": "RR-1796808147905",
+      "userId": "umtzz6x3wp6qs",
+      "namn": "Elisabeth Terol",
+      "konto": "8242-0 53063300-7",
+      "camping": "CC Kapellskärs Camping",
+      "period": "oktober-november",
+      "syfte": "Projekt 203",
+      "resor": [],
+      "status": "utkast",
+      "skapad": "2026-12-09T09:22:27.905Z",
+      "skapadAv": "Elisabeth Terol"
     }
   ]
 }
