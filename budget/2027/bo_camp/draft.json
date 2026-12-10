@@ -61,7 +61,8 @@
     "gastavgift_antal": 1751,
     "gastavgift_pris": 425,
     "loner_sommarvard": 8,
-    "loner_vintervard": 3
+    "loner_vintervard": 3,
+    "el_intakt_sommar_kwh": 0
   },
   "investeringar": [
     {
@@ -341,5 +342,5 @@
       "y2031": 0
     }
   ],
-  "autosparad": "2026-12-10T20:36:58.627Z"
+  "autosparad": "2026-12-10T20:46:19.431Z"
 }
