@@ -2056,7 +2056,7 @@
           "pnr": "19760404-0563",
           "date": "2026-12-12",
           "timeIn": "13:51",
-          "timeOut": "",
+          "timeOut": "23:05",
           "registeredBy": "Restaurang Östnora",
           "registeredAt": "2026-12-12T12:51:48.690Z",
           "manual": false,
@@ -3554,6 +3554,15 @@
           "detail": "Marie Tirmén Olén stämplade in 13:51",
           "oldVal": "",
           "newVal": "13:51"
+        },
+        {
+          "id": "mxkyrem6tokgf",
+          "ts": "2026-12-12T22:05:36.318Z",
+          "user": "Restaurang Östnora",
+          "action": "out",
+          "detail": "Marie Tirmén Olén stämplade ut 23:05",
+          "oldVal": "",
+          "newVal": "23:05"
         }
       ]
     }
