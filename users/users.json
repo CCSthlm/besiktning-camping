@@ -2042,7 +2042,7 @@
           "pnr": "19750729-0588",
           "date": "2026-12-12",
           "timeIn": "13:51",
-          "timeOut": "",
+          "timeOut": "23:05",
           "registeredBy": "Restaurang Östnora",
           "registeredAt": "2026-12-12T12:51:46.258Z",
           "manual": false,
@@ -3561,6 +3561,15 @@
           "user": "Restaurang Östnora",
           "action": "out",
           "detail": "Marie Tirmén Olén stämplade ut 23:05",
+          "oldVal": "",
+          "newVal": "23:05"
+        },
+        {
+          "id": "mxkyrmg0rgye1",
+          "ts": "2026-12-12T22:05:46.464Z",
+          "user": "Restaurang Östnora",
+          "action": "out",
+          "detail": "Linda Wahlund stämplade ut 23:05",
           "oldVal": "",
           "newVal": "23:05"
         }
