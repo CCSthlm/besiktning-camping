@@ -2007,6 +2007,20 @@
           "manualReason": "",
           "edited": false,
           "campingId": "c8"
+        },
+        {
+          "id": "mxkeyyuimtzoz",
+          "name": "Bo Wahlund",
+          "pnr": "19580412-0250",
+          "date": "2026-12-12",
+          "timeIn": "13:51",
+          "timeOut": "",
+          "registeredBy": "Restaurang Östnora",
+          "registeredAt": "2026-12-12T12:51:36.810Z",
+          "manual": false,
+          "manualReason": "",
+          "edited": false,
+          "campingId": "c8"
         }
       ],
       "personal": [
@@ -3462,6 +3476,15 @@
           "detail": "Sussi Törnander stämplade ut 21:45",
           "oldVal": "",
           "newVal": "21:45"
+        },
+        {
+          "id": "mxkeyyuizfy6p",
+          "ts": "2026-12-12T12:51:36.810Z",
+          "user": "Restaurang Östnora",
+          "action": "in",
+          "detail": "Bo Wahlund stämplade in 13:51",
+          "oldVal": "",
+          "newVal": "13:51"
         }
       ]
     }
