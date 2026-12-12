@@ -2049,6 +2049,20 @@
           "manualReason": "",
           "edited": false,
           "campingId": "c8"
+        },
+        {
+          "id": "mxkez80i784qm",
+          "name": "Marie Tirmén Olén",
+          "pnr": "19760404-0563",
+          "date": "2026-12-12",
+          "timeIn": "13:51",
+          "timeOut": "",
+          "registeredBy": "Restaurang Östnora",
+          "registeredAt": "2026-12-12T12:51:48.690Z",
+          "manual": false,
+          "manualReason": "",
+          "edited": false,
+          "campingId": "c8"
         }
       ],
       "personal": [
@@ -3529,6 +3543,15 @@
           "user": "Restaurang Östnora",
           "action": "in",
           "detail": "Linda Wahlund stämplade in 13:51",
+          "oldVal": "",
+          "newVal": "13:51"
+        },
+        {
+          "id": "mxkez80i37x99",
+          "ts": "2026-12-12T12:51:48.690Z",
+          "user": "Restaurang Östnora",
+          "action": "in",
+          "detail": "Marie Tirmén Olén stämplade in 13:51",
           "oldVal": "",
           "newVal": "13:51"
         }
