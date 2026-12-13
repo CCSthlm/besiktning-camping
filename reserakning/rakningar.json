@@ -549,7 +549,17 @@
       "camping": "CC Örstigs Camping",
       "period": "Juni 2026",
       "syfte": "Hämta Snäckan och Skalis",
-      "resor": [],
+      "resor": [
+        {
+          "datum": "2026-06-17",
+          "fordonstyp": "bil",
+          "stracka": "Oxelösund-Storsved-Oxelösund",
+          "km": 300,
+          "ersattning": 750,
+          "syfte": "Hämta Snäckan och Skalis",
+          "ts": "2026-12-13T14:29:26.004Z"
+        }
+      ],
       "status": "utkast",
       "skapad": "2026-12-13T14:29:00.295Z",
       "skapadAv": "Susanne  Berglund Örstig"
