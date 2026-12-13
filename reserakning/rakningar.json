@@ -510,9 +510,11 @@
           "ts": "2026-12-13T13:04:29.105Z"
         }
       ],
-      "status": "utkast",
+      "status": "inskickad",
       "skapad": "2026-12-13T12:59:26.027Z",
-      "skapadAv": "Cristina Sundberg"
+      "skapadAv": "Cristina Sundberg",
+      "signeradAv": "Cristina Sundberg",
+      "signeradTs": "2026-12-13T13:04:50.576Z"
     }
   ]
 }
