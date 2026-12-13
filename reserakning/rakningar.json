@@ -590,6 +590,19 @@
       "skapadAv": "Susanne  Berglund Örstig",
       "signeradAv": "Susanne  Berglund Örstig",
       "signeradTs": "2026-12-13T14:39:19.091Z"
+    },
+    {
+      "id": "RR-1797173147957",
+      "userId": "domain_susanne.berglund@cc-camping.se",
+      "namn": "Anders Berglund Örstig",
+      "konto": "30740264176",
+      "camping": "Sektionen",
+      "period": "April 2026",
+      "syfte": "Årsmöte",
+      "resor": [],
+      "status": "utkast",
+      "skapad": "2026-12-13T14:45:47.957Z",
+      "skapadAv": "Susanne  Berglund Örstig"
     }
   ]
 }
