@@ -574,7 +574,17 @@
       "camping": "Sektionen",
       "period": "Februari 2026",
       "syfte": "Styrelsemöte",
-      "resor": [],
+      "resor": [
+        {
+          "datum": "2026-02-07",
+          "fordonstyp": "bil",
+          "stracka": "Oxelösund-Solna-Oxelösund",
+          "km": 200,
+          "ersattning": 500,
+          "syfte": "Styrelsemöte",
+          "ts": "2026-12-13T14:39:05.152Z"
+        }
+      ],
       "status": "utkast",
       "skapad": "2026-12-13T14:38:32.374Z",
       "skapadAv": "Susanne  Berglund Örstig"
