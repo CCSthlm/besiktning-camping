@@ -524,7 +524,17 @@
       "camping": "CC Örstigs Camping",
       "period": "April 2026",
       "syfte": "Superuser möte",
-      "resor": [],
+      "resor": [
+        {
+          "datum": "2026-04-12",
+          "fordonstyp": "bil",
+          "stracka": "Oxelösund-Solna-Oxelösund",
+          "km": 200,
+          "ersattning": 500,
+          "syfte": "Superuser möte",
+          "ts": "2026-12-13T14:24:34.292Z"
+        }
+      ],
       "status": "utkast",
       "skapad": "2026-12-13T14:22:36.886Z",
       "skapadAv": "Susanne  Berglund Örstig"
