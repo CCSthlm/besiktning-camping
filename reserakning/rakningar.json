@@ -615,6 +615,19 @@
       "skapadAv": "Susanne  Berglund Örstig",
       "signeradAv": "Susanne  Berglund Örstig",
       "signeradTs": "2026-12-13T14:46:44.348Z"
+    },
+    {
+      "id": "RR-1797173237917",
+      "userId": "domain_susanne.berglund@cc-camping.se",
+      "namn": "Anders Berglund Örstig",
+      "konto": "30740264176",
+      "camping": "CC Örstigs Camping",
+      "period": "Augusti 2026",
+      "syfte": "Hämta Parasoll",
+      "resor": [],
+      "status": "utkast",
+      "skapad": "2026-12-13T14:47:17.918Z",
+      "skapadAv": "Susanne  Berglund Örstig"
     }
   ]
 }
