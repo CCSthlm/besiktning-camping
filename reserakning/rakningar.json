@@ -490,7 +490,17 @@
       "camping": "Sektionen",
       "period": "December 2026",
       "syfte": "Styrelsemöte",
-      "resor": [],
+      "resor": [
+        {
+          "datum": "2026-12-13",
+          "fordonstyp": "bil",
+          "stracka": "Skogås-Sickla-Skogås",
+          "km": 32,
+          "ersattning": 80,
+          "syfte": "Styrelsemöte fysiskt",
+          "ts": "2026-12-13T13:01:05.687Z"
+        }
+      ],
       "status": "utkast",
       "skapad": "2026-12-13T12:59:26.027Z",
       "skapadAv": "Cristina Sundberg"
