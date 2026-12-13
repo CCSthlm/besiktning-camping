@@ -515,6 +515,19 @@
       "skapadAv": "Cristina Sundberg",
       "signeradAv": "Cristina Sundberg",
       "signeradTs": "2026-12-13T13:04:50.576Z"
+    },
+    {
+      "id": "RR-1797171756886",
+      "userId": "domain_susanne.berglund@cc-camping.se",
+      "namn": "Susanne  Berglund Örstig",
+      "konto": "30740264141",
+      "camping": "CC Örstigs Camping",
+      "period": "April 2026",
+      "syfte": "Superuser möte",
+      "resor": [],
+      "status": "utkast",
+      "skapad": "2026-12-13T14:22:36.886Z",
+      "skapadAv": "Susanne  Berglund Örstig"
     }
   ]
 }
