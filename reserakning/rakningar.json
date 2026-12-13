@@ -624,7 +624,17 @@
       "camping": "CC Örstigs Camping",
       "period": "Augusti 2026",
       "syfte": "Hämta Parasoll",
-      "resor": [],
+      "resor": [
+        {
+          "datum": "2026-08-28",
+          "fordonstyp": "bil",
+          "stracka": "Oxelösund-Mista-Oxelösund",
+          "km": 222,
+          "ersattning": 555,
+          "syfte": "Hämta parasoll",
+          "ts": "2026-12-13T14:47:50.187Z"
+        }
+      ],
       "status": "utkast",
       "skapad": "2026-12-13T14:47:17.918Z",
       "skapadAv": "Susanne  Berglund Örstig"
