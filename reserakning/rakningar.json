@@ -492,6 +492,15 @@
       "syfte": "Styrelsemöte",
       "resor": [
         {
+          "datum": "2026-03-26",
+          "fordonstyp": "bil",
+          "stracka": "Skogås-Sickla-Skogås",
+          "km": 32,
+          "ersattning": 80,
+          "syfte": "Styrelsemöte fysiskt",
+          "ts": "2026-12-13T13:04:12.165Z"
+        },
+        {
           "datum": "2026-12-13",
           "fordonstyp": "bil",
           "stracka": "Skogås-Sickla-Skogås",
