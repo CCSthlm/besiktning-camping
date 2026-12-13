@@ -533,6 +533,15 @@
           "ersattning": 500,
           "syfte": "Superuser möte",
           "ts": "2026-12-13T14:24:34.292Z"
+        },
+        {
+          "datum": "2026-06-17",
+          "fordonstyp": "bil",
+          "stracka": "Oxelösund-Storsved-Oxelösund",
+          "km": 300,
+          "ersattning": 750,
+          "syfte": "Hämta Snäckan och Skalis",
+          "ts": "2026-12-13T14:28:06.680Z"
         }
       ],
       "status": "utkast",
