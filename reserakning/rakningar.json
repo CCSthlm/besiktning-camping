@@ -610,9 +610,11 @@
           "ts": "2026-12-13T14:46:29.157Z"
         }
       ],
-      "status": "utkast",
+      "status": "inskickad",
       "skapad": "2026-12-13T14:45:47.957Z",
-      "skapadAv": "Susanne  Berglund Örstig"
+      "skapadAv": "Susanne  Berglund Örstig",
+      "signeradAv": "Susanne  Berglund Örstig",
+      "signeradTs": "2026-12-13T14:46:44.348Z"
     }
   ]
 }
