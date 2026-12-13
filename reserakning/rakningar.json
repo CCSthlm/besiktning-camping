@@ -599,7 +599,17 @@
       "camping": "Sektionen",
       "period": "April 2026",
       "syfte": "Årsmöte",
-      "resor": [],
+      "resor": [
+        {
+          "datum": "2026-04-25",
+          "fordonstyp": "bil",
+          "stracka": "Oxelösund-Björk-Ö-Oxelösund",
+          "km": 402,
+          "ersattning": 1005,
+          "syfte": "Årsmöte",
+          "ts": "2026-12-13T14:46:29.157Z"
+        }
+      ],
       "status": "utkast",
       "skapad": "2026-12-13T14:45:47.957Z",
       "skapadAv": "Susanne  Berglund Örstig"
