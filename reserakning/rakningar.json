@@ -635,11 +635,14 @@
           "ts": "2026-12-13T14:47:50.187Z"
         }
       ],
-      "status": "inskickad",
+      "status": "godkand",
       "skapad": "2026-12-13T14:47:17.918Z",
       "skapadAv": "Susanne  Berglund Örstig",
       "signeradAv": "Susanne  Berglund Örstig",
-      "signeradTs": "2026-12-13T14:47:57.410Z"
+      "signeradTs": "2026-12-13T14:47:57.410Z",
+      "statusKommentar": "Utbet 22/12 2026",
+      "statusTs": "2026-12-18T07:52:53.351Z",
+      "statusAv": "Anna Söderman"
     }
   ]
 }
