@@ -510,11 +510,14 @@
           "ts": "2026-12-13T13:04:29.105Z"
         }
       ],
-      "status": "inskickad",
+      "status": "godkand",
       "skapad": "2026-12-13T12:59:26.027Z",
       "skapadAv": "Cristina Sundberg",
       "signeradAv": "Cristina Sundberg",
-      "signeradTs": "2026-12-13T13:04:50.576Z"
+      "signeradTs": "2026-12-13T13:04:50.576Z",
+      "statusKommentar": "Utbet 22/12 2026",
+      "statusTs": "2026-12-18T07:53:46.723Z",
+      "statusAv": "Anna Söderman"
     },
     {
       "id": "RR-1797171756886",
