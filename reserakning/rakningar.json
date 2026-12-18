@@ -476,11 +476,14 @@
           "ts": "2026-12-09T09:26:53.359Z"
         }
       ],
-      "status": "inskickad",
+      "status": "godkand",
       "skapad": "2026-12-09T09:22:27.905Z",
       "skapadAv": "Elisabeth Terol",
       "signeradAv": "Elisabeth Terol",
-      "signeradTs": "2026-12-09T09:27:13.927Z"
+      "signeradTs": "2026-12-09T09:27:13.927Z",
+      "statusKommentar": "Utbet 22/12 2026",
+      "statusTs": "2026-12-18T07:54:07.080Z",
+      "statusAv": "Anna Söderman"
     },
     {
       "id": "RR-1797166766027",
