@@ -66,6 +66,7 @@
   },
   "kommentarer": {
     "3010": "",
+    "3014": "mer platser ökade intäkter från 722 till 750 000  //SL",
     "3313": "Det här är pengar som kommer från Riks för inlösta presentkort för nya medlemmar. Ni bör lägga noll kr här.",
     "4010": "Ökad till 420 000 //SL",
     "4011": "Inv 2026 = 231 000:- Har minskat kostnaden för 2027...från 230' till 200 000//SL",
@@ -132,5 +133,5 @@
       "y2031": 0
     }
   ],
-  "autosparad": "2026-12-20T16:09:00.798Z"
+  "autosparad": "2026-12-20T16:12:11.208Z"
 }
