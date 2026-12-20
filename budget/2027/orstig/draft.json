@@ -17,8 +17,9 @@
     "gastavgift_antal": 767,
     "gastavgift_pris": 339.29,
     "soc_avg_lonekostnad": 160000,
-    "el_intakt_vinter_kwh": 115000
+    "el_intakt_vinter_kwh": 115000,
+    "el_kostnad_sommar_kwh": 80000
   },
   "investeringar": [],
-  "autosparad": "2026-12-20T11:34:32.921Z"
+  "autosparad": "2026-12-20T11:35:21.758Z"
 }
