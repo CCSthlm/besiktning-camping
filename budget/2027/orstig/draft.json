@@ -2,6 +2,7 @@
   "kontoVarden": {
     "3011": 34500,
     "3012": 22500,
+    "3016": 30000,
     "8830": -220000
   },
   "kommentarer": {
@@ -24,5 +25,5 @@
     "el_kostnad_vinter_kwh": 115000
   },
   "investeringar": [],
-  "autosparad": "2026-12-20T11:37:48.253Z"
+  "autosparad": "2026-12-20T11:37:59.198Z"
 }
