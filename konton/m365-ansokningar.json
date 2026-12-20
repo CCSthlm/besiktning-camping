@@ -557,6 +557,24 @@
         "kommentar": "",
         "ts": "2026-10-14T18:54:53.331Z"
       }
+    },
+    {
+      "id": "M365-2612-FQ72",
+      "ts": "2026-12-20T15:19:30.918Z",
+      "status": "ny",
+      "fname": "Hans",
+      "lname": "Östman",
+      "pnr": "19510215-8978",
+      "mobil": "0736571989",
+      "email": "hans.ostman@cc-camping.se",
+      "adress": "Slingerstigen 40, 134 67 Ingarö",
+      "anläggning": "Sektionen (ej campingspecifik)",
+      "roll": "Styrelse",
+      "ansForm": "Ideell",
+      "startDatum": "2026-12-20",
+      "chef": "Massimo Johansson",
+      "övrigt": "",
+      "gdpr": true
     }
   ]
 }
