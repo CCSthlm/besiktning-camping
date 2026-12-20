@@ -68,7 +68,7 @@
     "3010": "",
     "3313": "Det här är pengar som kommer från Riks för inlösta presentkort för nya medlemmar. Ni bör lägga noll kr här.",
     "4010": "Ökad till 420 000 //SL",
-    "4011": "Inv 2026 = 231 000:- Bör vi minska kostnaden för 2027?",
+    "4011": "Inv 2026 = 231 000:- Har minskat kostnaden för 2027...från 230' till 200 000//SL",
     "4308": "",
     "5213": "Denna har jag flyttat till konto 5645 men utfallet blir detsamma.",
     "6540": "Ska ni inte ha kvar Bambora? nej",
@@ -129,5 +129,5 @@
       "y2031": 0
     }
   ],
-  "autosparad": "2026-12-20T12:13:39.936Z"
+  "autosparad": "2026-12-20T12:14:53.857Z"
 }
