@@ -84,7 +84,7 @@
     "helarsplatser_antal": 61,
     "helarsplatser_pris": 16517.86,
     "gastavgift_pris": 380,
-    "gastavgift_antal": 1950,
+    "gastavgift_antal": 1955,
     "loner_sommarvard": 17,
     "loner_vintervard": 4,
     "arvoden_antal": 2,
@@ -133,5 +133,5 @@
       "y2031": 0
     }
   ],
-  "autosparad": "2026-12-20T16:13:30.141Z"
+  "autosparad": "2026-12-20T16:13:36.283Z"
 }
