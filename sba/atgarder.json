@@ -95,7 +95,91 @@
       "deadline": null,
       "status": "Öppen",
       "skapad": "2026-12-20T10:04:42.080Z"
+    },
+    {
+      "id": "SBA-AT-1797761086342-eol",
+      "kalla": "Brandskyddsrond",
+      "kallaId": "SR-SBA-1797761086342",
+      "titel": "Rondavvikelse: Kontrollmärke ej utgånget",
+      "beskrivning": "Senaste besiktning juni-2025",
+      "camping": "CC Östnora Camping",
+      "ansvarig": "",
+      "deadline": null,
+      "status": "Öppen",
+      "skapad": "2026-12-20T10:04:46.342Z"
+    },
+    {
+      "id": "SBA-AT-1797761086342-fw0",
+      "kalla": "Brandskyddsrond",
+      "kallaId": "SR-SBA-1797761086342",
+      "titel": "Rondavvikelse: Nödutgångsskyltar belysta och synliga",
+      "beskrivning": "Efterlysande skyltar i servering. Saknas i övriga utrymmen se not 1",
+      "camping": "CC Östnora Camping",
+      "ansvarig": "",
+      "deadline": null,
+      "status": "Öppen",
+      "skapad": "2026-12-20T10:04:46.342Z"
+    },
+    {
+      "id": "SBA-AT-1797761086342-sze",
+      "kalla": "Brandskyddsrond",
+      "kallaId": "SR-SBA-1797761086342",
+      "titel": "Rondavvikelse: Samlingspunkt tydligt markerad",
+      "beskrivning": "Finns ej",
+      "camping": "CC Östnora Camping",
+      "ansvarig": "",
+      "deadline": null,
+      "status": "Öppen",
+      "skapad": "2026-12-20T10:04:46.342Z"
+    },
+    {
+      "id": "SBA-AT-1797761086342-evj",
+      "kalla": "Brandskyddsrond",
+      "kallaId": "SR-SBA-1797761086342",
+      "titel": "Rondavvikelse: Elcentral fri från brandfarligt material",
+      "beskrivning": "Centraler, 2 st behöver rensas. Elcentral flytt av material till mindre förråd. Undercentral med VV-beredare tas material bort från golv och sätt som lämpligt upp på vägg (risk för vattenskada)",
+      "camping": "CC Östnora Camping",
+      "ansvarig": "",
+      "deadline": null,
+      "status": "Öppen",
+      "skapad": "2026-12-20T10:04:46.342Z"
+    },
+    {
+      "id": "SBA-AT-1797761086342-dc2",
+      "kalla": "Brandskyddsrond",
+      "kallaId": "SR-SBA-1797761086342",
+      "titel": "Rondavvikelse: Varningsskylt för gasol uppsatt",
+      "beskrivning": "Oklart var gasolflaskor ska förvaras. Idag sker det i serveringsdel",
+      "camping": "CC Östnora Camping",
+      "ansvarig": "",
+      "deadline": null,
+      "status": "Öppen",
+      "skapad": "2026-12-20T10:04:46.342Z"
+    },
+    {
+      "id": "SBA-AT-1797761086342-q9j",
+      "kalla": "Brandskyddsrond",
+      "kallaId": "SR-SBA-1797761086342",
+      "titel": "Rondavvikelse: Brandregler synliga på campingen",
+      "beskrivning": "Bättre skyltning behövs vid reception, diskrum och grillplats",
+      "camping": "CC Östnora Camping",
+      "ansvarig": "",
+      "deadline": null,
+      "status": "Öppen",
+      "skapad": "2026-12-20T10:04:46.342Z"
+    },
+    {
+      "id": "SBA-AT-1797761086342-cyp",
+      "kalla": "Brandskyddsrond",
+      "kallaId": "SR-SBA-1797761086342",
+      "titel": "Rondavvikelse: Telefonnummer till nödnummer (112) synligt",
+      "beskrivning": "Sätts upp i samband med brandregler vid receptionen",
+      "camping": "CC Östnora Camping",
+      "ansvarig": "",
+      "deadline": null,
+      "status": "Öppen",
+      "skapad": "2026-12-20T10:04:46.342Z"
     }
   ],
-  "uppdaterad": "2026-12-20T10:04:42.081Z"
+  "uppdaterad": "2026-12-20T10:04:46.342Z"
 }
