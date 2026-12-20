@@ -19,8 +19,8 @@
     "soc_avg_lonekostnad": 160000,
     "el_intakt_vinter_kwh": 115000,
     "el_kostnad_sommar_kwh": 75000,
-    "el_kostnad_vinter_kwh": 100000
+    "el_kostnad_vinter_kwh": 115000
   },
   "investeringar": [],
-  "autosparad": "2026-12-20T11:36:20.237Z"
+  "autosparad": "2026-12-20T11:36:29.783Z"
 }
