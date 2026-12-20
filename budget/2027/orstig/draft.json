@@ -9,15 +9,15 @@
   },
   "paramVarden": {
     "helarsplatser_antal": 81,
-    "helarsplatser_pris": 16071.43,
+    "helarsplatser_pris": 16517.86,
     "loner_sommarvard": 3,
     "loner_vintervard": 2,
     "arvoden_antal": 1,
     "arvoden_belopp": 35000,
-    "gastavgift_antal": 843,
+    "gastavgift_antal": 737,
     "gastavgift_pris": 339.29,
     "soc_avg_lonekostnad": 160000
   },
   "investeringar": [],
-  "autosparad": "2026-12-20T11:29:50.788Z"
+  "autosparad": "2026-12-20T11:31:20.430Z"
 }
