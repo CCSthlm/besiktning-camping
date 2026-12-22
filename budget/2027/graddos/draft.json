@@ -40,7 +40,7 @@
     "arvoden_antal": 1,
     "arvoden_belopp": 25000,
     "soc_avg_lonekostnad": 20000,
-    "loner_sommarvard": 14,
+    "loner_sommarvard": 18,
     "loner_vintervard": 2
   },
   "investeringar": [
@@ -57,5 +57,5 @@
       "y2031": 0
     }
   ],
-  "autosparad": "2026-12-22T23:14:43.342Z"
+  "autosparad": "2026-12-22T23:14:48.847Z"
 }
