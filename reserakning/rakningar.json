@@ -670,7 +670,17 @@
       "camping": "CC Kapellskärs Camping",
       "period": "oktober-november",
       "syfte": "Projekt 203 och utbildning på Östnora",
-      "resor": [],
+      "resor": [
+        {
+          "datum": "2026-10-26",
+          "fordonstyp": "bil",
+          "stracka": "Norrtälje-Kapellskär-Norrtälje",
+          "km": 50,
+          "ersattning": 125,
+          "syfte": "Projekt 203",
+          "ts": "2026-12-27T15:52:11.501Z"
+        }
+      ],
       "status": "utkast",
       "skapad": "2026-12-27T15:51:22.320Z",
       "skapadAv": "Elisabeth Terol"
