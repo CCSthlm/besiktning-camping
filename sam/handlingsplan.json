@@ -395,7 +395,19 @@
       "deadline": null,
       "status": "Klar",
       "skapad": "2026-12-20T10:04:46.342Z"
+    },
+    {
+      "id": "SAM-SBA-SBA-AT-1797761086342-eol",
+      "kalla": "SBA",
+      "kallaId": "SBA-AT-1797761086342-eol",
+      "titel": "[SBA] Rondavvikelse: Kontrollmärke ej utgånget",
+      "beskrivning": "Senaste besiktning juni-2025",
+      "camping": "CC Östnora Camping",
+      "ansvarig": "",
+      "deadline": null,
+      "status": "Öppen",
+      "skapad": "2026-12-20T10:04:46.342Z"
     }
   ],
-  "uppdaterad": "2026-12-27T18:58:33.125Z"
+  "uppdaterad": "2026-12-27T18:59:53.284Z"
 }
