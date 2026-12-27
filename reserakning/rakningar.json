@@ -661,6 +661,19 @@
       "statusKommentar": "Utbet 22/12 2026",
       "statusTs": "2026-12-18T07:52:53.351Z",
       "statusAv": "Anna Söderman"
+    },
+    {
+      "id": "RR-1798386682320",
+      "userId": "umtzz6x3wp6qs",
+      "namn": "Seppo Sundström",
+      "konto": "8242-03516938-2",
+      "camping": "CC Kapellskärs Camping",
+      "period": "oktober-november",
+      "syfte": "Projekt 203 och utbildning på Östnora",
+      "resor": [],
+      "status": "utkast",
+      "skapad": "2026-12-27T15:51:22.320Z",
+      "skapadAv": "Elisabeth Terol"
     }
   ]
 }
