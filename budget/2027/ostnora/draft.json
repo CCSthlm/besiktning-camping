@@ -91,7 +91,7 @@
     "arvoden_belopp": 25000,
     "soc_avg_lonekostnad": 575000,
     "el_intakt_sommar_kwh": 78000,
-    "el_intakt_vinter_kwh": 135000,
+    "el_intakt_vinter_kwh": 130000,
     "el_kostnad_sommar_kwh": 92000,
     "el_kostnad_vinter_kwh": 130000
   },
@@ -145,5 +145,5 @@
       "y2031": 0
     }
   ],
-  "autosparad": "2026-12-27T18:11:51.098Z"
+  "autosparad": "2026-12-27T18:22:36.666Z"
 }
