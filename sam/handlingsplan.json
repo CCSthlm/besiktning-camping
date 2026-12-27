@@ -359,7 +359,19 @@
       "deadline": null,
       "status": "Öppen",
       "skapad": "2026-12-20T10:04:47.857Z"
+    },
+    {
+      "id": "SAM-SBA-SBA-AT-1797761086342-fw0",
+      "kalla": "SBA",
+      "kallaId": "SBA-AT-1797761086342-fw0",
+      "titel": "[SBA] Rondavvikelse: Nödutgångsskyltar belysta och synliga",
+      "beskrivning": "Efterlysande skyltar i servering. Saknas i övriga utrymmen se not 1",
+      "camping": "CC Östnora Camping",
+      "ansvarig": "Evert Olen",
+      "deadline": null,
+      "status": "Öppen",
+      "skapad": "2026-12-20T10:04:46.342Z"
     }
   ],
-  "uppdaterad": "2026-12-20T10:04:47.857Z"
+  "uppdaterad": "2026-12-27T18:56:11.970Z"
 }
