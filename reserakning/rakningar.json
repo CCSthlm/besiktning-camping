@@ -724,6 +724,15 @@
           "ersattning": 125,
           "syfte": "Projekt 203",
           "ts": "2026-12-27T15:56:41.323Z"
+        },
+        {
+          "datum": "2026-11-09",
+          "fordonstyp": "bil",
+          "stracka": "Norrtälje-Kapellskär-Norrtälje",
+          "km": 50,
+          "ersattning": 125,
+          "syfte": "Projekt 203",
+          "ts": "2026-12-27T15:56:59.993Z"
         }
       ],
       "status": "utkast",
