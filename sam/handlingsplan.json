@@ -419,7 +419,19 @@
       "deadline": null,
       "status": "Klar",
       "skapad": "2026-12-20T10:04:46.342Z"
+    },
+    {
+      "id": "SAM-SBA-SBA-AT-1797761086342-q9j",
+      "kalla": "SBA",
+      "kallaId": "SBA-AT-1797761086342-q9j",
+      "titel": "[SBA] Rondavvikelse: Brandregler synliga på campingen",
+      "beskrivning": "Bättre skyltning behövs vid reception, diskrum och grillplats",
+      "camping": "CC Östnora Camping",
+      "ansvarig": "",
+      "deadline": null,
+      "status": "Klar",
+      "skapad": "2026-12-20T10:04:46.342Z"
     }
   ],
-  "uppdaterad": "2026-12-27T19:02:21.632Z"
+  "uppdaterad": "2026-12-27T19:04:04.683Z"
 }
