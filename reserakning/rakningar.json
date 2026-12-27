@@ -753,9 +753,11 @@
           "ts": "2026-12-27T15:58:11.817Z"
         }
       ],
-      "status": "utkast",
+      "status": "inskickad",
       "skapad": "2026-12-27T15:51:22.320Z",
-      "skapadAv": "Elisabeth Terol"
+      "skapadAv": "Elisabeth Terol",
+      "signeradAv": "Elisabeth Terol",
+      "signeradTs": "2026-12-27T15:58:30.464Z"
     }
   ]
 }
