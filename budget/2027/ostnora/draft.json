@@ -69,7 +69,7 @@
     "3014": "mer platser ökade intäkter från 722 till 750 000  //SL",
     "3313": "Det här är pengar som kommer från Riks för inlösta presentkort för nya medlemmar. Ni bör lägga noll kr här.",
     "4010": "Ökad till 420 000 //SL",
-    "4011": "Inv 2026 = 231 000:- Har minskat kostnaden för 2027...från 230' till 200 000//SL",
+    "4011": "Inv 2026 = 231 000:- Har minskat kostnaden för 2027...från 230' till 120 000 - Diskhus flyttat till 2028//SL",
     "4308": "",
     "5110": "Kolla kostnad för 2027 - redigera siffror",
     "5162": "Ökade kostnader pga nya regler från 40 000 till 80 000",
@@ -145,5 +145,5 @@
       "y2031": 0
     }
   ],
-  "autosparad": "2026-12-20T16:19:45.313Z"
+  "autosparad": "2026-12-27T17:40:13.375Z"
 }
