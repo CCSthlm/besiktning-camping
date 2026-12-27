@@ -431,7 +431,19 @@
       "deadline": null,
       "status": "Klar",
       "skapad": "2026-12-20T10:04:46.342Z"
+    },
+    {
+      "id": "SAM-SBA-SBA-AT-1797761086342-dc2",
+      "kalla": "SBA",
+      "kallaId": "SBA-AT-1797761086342-dc2",
+      "titel": "[SBA] Rondavvikelse: Varningsskylt för gasol uppsatt",
+      "beskrivning": "Oklart var gasolflaskor ska förvaras. Idag sker det i serveringsdel",
+      "camping": "CC Östnora Camping",
+      "ansvarig": "",
+      "deadline": null,
+      "status": "Klar",
+      "skapad": "2026-12-20T10:04:46.342Z"
     }
   ],
-  "uppdaterad": "2026-12-27T19:04:04.683Z"
+  "uppdaterad": "2026-12-27T19:05:42.609Z"
 }
