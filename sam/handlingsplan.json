@@ -383,7 +383,19 @@
       "deadline": null,
       "status": "Klar",
       "skapad": "2026-12-20T10:04:42.080Z"
+    },
+    {
+      "id": "SAM-SBA-SBA-AT-1797761086342-cyp",
+      "kalla": "SBA",
+      "kallaId": "SBA-AT-1797761086342-cyp",
+      "titel": "[SBA] Rondavvikelse: Telefonnummer till nödnummer (112) synligt",
+      "beskrivning": "Sätts upp i samband med brandregler vid receptionen",
+      "camping": "CC Östnora Camping",
+      "ansvarig": "",
+      "deadline": null,
+      "status": "Klar",
+      "skapad": "2026-12-20T10:04:46.342Z"
     }
   ],
-  "uppdaterad": "2026-12-27T18:58:01.187Z"
+  "uppdaterad": "2026-12-27T18:58:33.125Z"
 }
