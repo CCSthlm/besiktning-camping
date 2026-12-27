@@ -742,6 +742,15 @@
           "ersattning": 125,
           "syfte": "Projekt 203",
           "ts": "2026-12-27T15:57:32.499Z"
+        },
+        {
+          "datum": "2026-11-22",
+          "fordonstyp": "bil",
+          "stracka": "Norrtälje-Östnora-Norrtälje",
+          "km": 190,
+          "ersattning": 475,
+          "syfte": "Utbildning hjullastare",
+          "ts": "2026-12-27T15:58:11.817Z"
         }
       ],
       "status": "utkast",
