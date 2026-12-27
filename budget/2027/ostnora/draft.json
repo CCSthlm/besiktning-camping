@@ -2,7 +2,7 @@
   "kontoVarden": {
     "3012": 40000,
     "3016": 115000,
-    "3024": 27000,
+    "3024": 12000,
     "3029": 5000,
     "3030": 1000,
     "3044": 4000,
@@ -25,7 +25,7 @@
     "3840": 1000,
     "3990": 168550,
     "4010": 420000,
-    "4011": 170000,
+    "4011": 120000,
     "4301": 120000,
     "4302": 250000,
     "4303": 25000,
@@ -67,14 +67,15 @@
   "kommentarer": {
     "3010": "",
     "3014": "mer platser ökade intäkter från 722 till 750 000  //SL",
+    "3024": "4st uppstälningsplatser",
     "3313": "Det här är pengar som kommer från Riks för inlösta presentkort för nya medlemmar. Ni bör lägga noll kr här.",
     "4010": "Ökad till 420 000 //SL",
-    "4011": "Inv 2026 = 231 000:- Har minskat kostnaden för 2027...från 230' till 120 000 - Diskhus flyttat till 2028//SL\nFörslag ligger på att renovera diskhuset med 75000:-//SL (27/12 26)",
+    "4011": "Inv 2026 = 231 000:- Har minskat kostnaden för 2027...från 230' till 120 000 - Diskhus flyttat till 2028//SL",
     "4308": "",
     "5110": "Kolla kostnad för 2027 - redigera siffror",
     "5162": "Ökade kostnader pga nya regler från 40 000 till 80 000",
     "5212": "Höjer från 30 till 45 000",
-    "5213": "Denna har jag flyttat till konto 5645 men utfallet blir detsamma.",
+    "5213": "",
     "6540": "Ska ni inte ha kvar Bambora? nej",
     "6570": "Här bör ni höja med 2-3000Kr. tom 31/10 låg det på 5922:-.         Ligger på kontokortsavgister 6040 men jag flyttar hit de",
     "7010": "150 000kr för löner och sedan 15st arvoden",
@@ -91,7 +92,7 @@
     "arvoden_belopp": 25000,
     "soc_avg_lonekostnad": 575000,
     "el_intakt_sommar_kwh": 78000,
-    "el_intakt_vinter_kwh": 130000,
+    "el_intakt_vinter_kwh": 135000,
     "el_kostnad_sommar_kwh": 92000,
     "el_kostnad_vinter_kwh": 130000
   },
@@ -145,5 +146,5 @@
       "y2031": 0
     }
   ],
-  "autosparad": "2026-12-27T18:22:36.666Z"
+  "autosparad": "2026-12-27T18:45:54.598Z"
 }
