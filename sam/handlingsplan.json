@@ -443,7 +443,19 @@
       "deadline": null,
       "status": "Klar",
       "skapad": "2026-12-20T10:04:46.342Z"
+    },
+    {
+      "id": "SAM-SBA-SBA-AT-1797761086342-evj",
+      "kalla": "SBA",
+      "kallaId": "SBA-AT-1797761086342-evj",
+      "titel": "[SBA] Rondavvikelse: Elcentral fri från brandfarligt material",
+      "beskrivning": "Centraler, 2 st behöver rensas. Elcentral flytt av material till mindre förråd. Undercentral med VV-beredare tas material bort från golv och sätt som lämpligt upp på vägg (risk för vattenskada)",
+      "camping": "CC Östnora Camping",
+      "ansvarig": "",
+      "deadline": null,
+      "status": "Klar",
+      "skapad": "2026-12-20T10:04:46.342Z"
     }
   ],
-  "uppdaterad": "2026-12-27T19:05:42.609Z"
+  "uppdaterad": "2026-12-27T19:08:08.911Z"
 }
