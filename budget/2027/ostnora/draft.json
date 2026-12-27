@@ -73,7 +73,7 @@
     "4011": "Inv 2026 = 231 000:- Har minskat kostnaden för 2027...från 230' till 120 000 - Diskhus flyttat till 2028//SL",
     "4308": "",
     "5110": "Kolla kostnad för 2027 - redigera siffror",
-    "5162": "Ökade kostnader pga nya regler från 40 000 till 80 000\nEnlig avtalet vi med SRV blir det 49600kr/året ex moms // ME",
+    "5162": "Ökade kostnader pga nya regler från 40 000 till 80 000\nEnlig avtalet vi med SRV blir det 49600kr/året ex moms  la 60000kr för margial med extra tömningar// ME",
     "5212": "Höjer från 30 till 45 000",
     "5213": "",
     "6540": "Ska ni inte ha kvar Bambora? nej",
@@ -146,5 +146,5 @@
       "y2031": 0
     }
   ],
-  "autosparad": "2026-12-27T18:49:52.355Z"
+  "autosparad": "2026-12-27T18:50:16.898Z"
 }
