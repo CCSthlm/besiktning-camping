@@ -39,7 +39,7 @@
   "paramVarden": {
     "arvoden_antal": 1,
     "arvoden_belopp": 25000,
-    "soc_avg_lonekostnad": 275000,
+    "soc_avg_lonekostnad": 300000,
     "loner_sommarvard": 9,
     "loner_vintervard": 2
   },
@@ -57,5 +57,5 @@
       "y2031": 0
     }
   ],
-  "autosparad": "2026-12-28T14:48:36.134Z"
+  "autosparad": "2026-12-28T14:49:08.970Z"
 }
