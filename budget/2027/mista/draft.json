@@ -19,7 +19,7 @@
     "3610": 10000,
     "3820": 9000,
     "4010": 250000,
-    "4011": 250000,
+    "4011": 45000,
     "4301": 23000,
     "4302": 20000,
     "4303": 12000,
@@ -77,16 +77,16 @@
   "investeringar": [
     {
       "kb": "30",
-      "omrade": "ej specat",
-      "atgard": "ej specat",
-      "kommentar": "",
+      "omrade": "Mark o säkerhet",
+      "atgard": "Markförstärkning, badsand, brandsläckarhus",
+      "kommentar": "markduk ocg grus för markförbättring bakom containrarna, ny sand till sandlådan och mer sand till badet. komplettering med nya hus till brandsläckarutrustningen",
       "y2026": 0,
-      "y2027": 250000,
+      "y2027": 45000,
       "y2028": 0,
       "y2029": 0,
       "y2030": 0,
       "y2031": 0
     }
   ],
-  "autosparad": "2026-12-20T16:32:28.944Z"
+  "autosparad": "2026-12-31T11:03:15.296Z"
 }
