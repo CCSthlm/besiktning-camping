@@ -19,7 +19,7 @@
     "3610": 10000,
     "3820": 9000,
     "4010": 250000,
-    "4011": 235000,
+    "4011": 250000,
     "4301": 23000,
     "4302": 20000,
     "4303": 12000,
@@ -170,7 +170,19 @@
       "y2029": 0,
       "y2030": 0,
       "y2031": 0
+    },
+    {
+      "kb": "30",
+      "omrade": "Servicehus",
+      "atgard": "Ny fläkt till toaletterna",
+      "kommentar": "Fläkten har för länge sedan passerat bäst före datum. Måste bytas så inte fukt och mögelskador uppstår",
+      "y2026": 0,
+      "y2027": 15000,
+      "y2028": 0,
+      "y2029": 0,
+      "y2030": 0,
+      "y2031": 0
     }
   ],
-  "autosparad": "2026-12-31T11:12:17.930Z"
+  "autosparad": "2026-12-31T11:13:49.942Z"
 }
