@@ -2063,6 +2063,20 @@
           "manualReason": "",
           "edited": false,
           "campingId": "c8"
+        },
+        {
+          "id": "mybpgmehmyls8",
+          "name": "Bo Wahlund",
+          "pnr": "19580412-0250",
+          "date": "2026-12-31",
+          "timeIn": "16:15",
+          "timeOut": "",
+          "registeredBy": "Restaurang Östnora",
+          "registeredAt": "2026-12-31T15:15:03.401Z",
+          "manual": false,
+          "manualReason": "",
+          "edited": false,
+          "campingId": "c8"
         }
       ],
       "personal": [
@@ -3590,6 +3604,15 @@
           "detail": "Ingalill Nore stämplade ut 23:05",
           "oldVal": "",
           "newVal": "23:05"
+        },
+        {
+          "id": "mybpgmehnigmt",
+          "ts": "2026-12-31T15:15:03.401Z",
+          "user": "Restaurang Östnora",
+          "action": "in",
+          "detail": "Bo Wahlund stämplade in 16:15",
+          "oldVal": "",
+          "newVal": "16:15"
         }
       ]
     }
