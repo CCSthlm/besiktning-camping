@@ -2091,6 +2091,20 @@
           "manualReason": "",
           "edited": false,
           "campingId": "c8"
+        },
+        {
+          "id": "mybpgsbfigf8o",
+          "name": "Linda Wahlund",
+          "pnr": "19750729-0588",
+          "date": "2026-12-31",
+          "timeIn": "16:15",
+          "timeOut": "",
+          "registeredBy": "Restaurang Östnora",
+          "registeredAt": "2026-12-31T15:15:11.067Z",
+          "manual": false,
+          "manualReason": "",
+          "edited": false,
+          "campingId": "c8"
         }
       ],
       "personal": [
@@ -3634,6 +3648,15 @@
           "user": "Restaurang Östnora",
           "action": "in",
           "detail": "Jan Törnander stämplade in 16:15",
+          "oldVal": "",
+          "newVal": "16:15"
+        },
+        {
+          "id": "mybpgsbfoztws",
+          "ts": "2026-12-31T15:15:11.067Z",
+          "user": "Restaurang Östnora",
+          "action": "in",
+          "detail": "Linda Wahlund stämplade in 16:15",
           "oldVal": "",
           "newVal": "16:15"
         }
