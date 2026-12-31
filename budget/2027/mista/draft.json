@@ -19,7 +19,7 @@
     "3610": 10000,
     "3820": 9000,
     "4010": 250000,
-    "4011": 195000,
+    "4011": 225000,
     "4301": 23000,
     "4302": 20000,
     "4303": 12000,
@@ -146,7 +146,19 @@
       "y2029": 0,
       "y2030": 0,
       "y2031": 0
+    },
+    {
+      "kb": "30",
+      "omrade": "Byggnation",
+      "atgard": "Utbyte av ena containern",
+      "kommentar": "Byte krävs av den äldre containern samt bygge av tak som vi har på den andra",
+      "y2026": 0,
+      "y2027": 30000,
+      "y2028": 0,
+      "y2029": 0,
+      "y2030": 0,
+      "y2031": 0
     }
   ],
-  "autosparad": "2026-12-31T11:10:24.633Z"
+  "autosparad": "2026-12-31T11:11:50.495Z"
 }
